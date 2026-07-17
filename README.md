@@ -5,13 +5,20 @@ Este projeto é um site responsivo e visualmente atrativo, dedicado à apresenta
 Funcionalidades:
 
 Página inicial com apresentação visual dos modelos
+
 Páginas específicas para categorias de veículos
+
 Design moderno e responsivo
+
 Área de cadastro para interação do usuário
 
 
 Tecnologias Utilizadas:
 
 HTML
+
 CSS
+
+
 JavaScript
+
