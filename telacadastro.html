@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="pasta/styleCadastro.css" />
+    <title>Tela de cadastro</title>
+  </head>
+  <body>
+    <div class="telacadastro">
+      <form id="formcadastro">
+        <h1>Tela de cadastro</h1>
+        <label for="cadastrousuario">Usuario</label>
+        <input
+          type="text"
+          id="cadastrousuario"
+          placeholder="Digite o usuario"
+          required
+        />
+        <label for="cadastrosenha">Senha</label>
+        <input
+          type="password"
+          id="cadastrosenha"
+          placeholder="Digite sua senha"
+          required
+        />
+        <br /><br />
+        <button type="submit" id="buttoncadastro">Cadastrar</button>
+        <p id="mensagemCadastro"></p>
+        <p>voltar para a tela anterior <a href="index.html">Voltar</a></p>
+      </form>
+    </div>
+    <script src="pasta/pasta/estrutura.js"></script>
+  </body>
+</html>

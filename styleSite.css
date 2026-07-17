@@ -1,0 +1,138 @@
+:root {
+    --card-border: #d1d5db;
+    --muted: #4b5563;
+    --text-dark: #111827;
+    --accent: #256;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+    color: var(--text-dark);
+}
+
+.top {
+    width: 100%;
+    background: linear-gradient(90deg, #0f172a, #1d4ed8);
+    padding: 20px 0 0;
+}
+
+.top img {
+    display: block;
+    width: min(100%, 1200px);
+    height: auto;
+    margin: 0 auto;
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.categorias {
+    padding: 30px 20px 10px;
+}
+
+.quit {
+    text-align: center;
+    padding: 0;
+}
+
+.quitbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+.quitbar p,
+.quitbar h1,
+.quitbar h4,
+.quitbar h3 {
+    margin: 0;
+    width: 100%;
+    max-width: 700px;
+}
+
+.quitbar p {
+    font-weight: bold;
+    color: var(--accent);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.quitbar h1 {
+    font-size: 2rem;
+}
+
+.quitbar h4 {
+    color: var(--muted);
+}
+
+.quitbar img {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    border-radius: 16px;
+    margin: 10px 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.quitbar h3 {
+    line-height: 1.6;
+    color: #374151;
+}
+
+.container {
+    padding: 30px 20px 10px;
+}
+
+.escolhas {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.escolhas h3 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.escolher {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.escolhagrid {
+    display: block;
+    padding: 24px 18px;
+    text-align: center;
+    font-weight: 800;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    border-radius: 18px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.escolhagrid:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.18);
+}
+
+.footersite {
+    text-align: center;
+    padding: 32px 20px 40px;
+    color: var(--muted);
+    font-size: 0.97rem;
+}
+
+
